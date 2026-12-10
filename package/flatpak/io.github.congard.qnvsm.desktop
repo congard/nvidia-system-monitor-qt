@@ -1,7 +1,7 @@
 [Desktop Entry]
 Encoding=UTF-8
 Type=Application
+Name=Nvidia System Monitor
 Exec=qnvsm
 Icon=io.github.congard.qnvsm
-Name=Nvidia System Monitor Qt
 Categories=System;Utility;Qt;
